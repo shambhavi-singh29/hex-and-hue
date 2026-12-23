@@ -1,8 +1,8 @@
-# Hex & Hue — Foundation Shade Inclusivity & Market-Gap Index
+﻿# Hex & Hue — Foundation Shade Inclusivity & Market-Gap Index
 
 **Hex & Hue** is an interactive data-journalism and beauty-tech assortment analytics study benchmarking **247 foundation shades** across 4 global leaders (**Fenty Beauty, Rare Beauty, MAC Cosmetics, Maybelline Global**) and 4 major Indian retail catalogs (**Kay Beauty, Maybelline India, Lakmé, SUGAR Cosmetics**).
 
-Using **CIE $L^*a^*b^*$ (D65) Perceptual Lightness** and undertone classification, the study quantifies where Indian retail catalogs stop short on deep skin tones and olive undertones—and translates those gaps into a prioritized 5-SKU launch roadmap.
+Using **CIE L*a*b* (D65) Perceptual Lightness** and undertone classification, the study quantifies where Indian retail catalogs stop short on deep skin tones and olive undertones—and translates those gaps into a prioritized 5-SKU launch roadmap.
 
 **Live Interactive Report:** [https://shambhavi-singh29.github.io/hex-and-hue/](https://shambhavi-singh29.github.io/hex-and-hue/)
 
@@ -50,7 +50,7 @@ Prioritized SKU launch roadmap targeting high-intent underserved segments across
 
 ## Methodology & Tech Stack
 
-- **Color-Space Conversion:** Hex swatches converted to **CIE $L^*a^*b^*$ (D65 illuminant)** in Python to measure human-perceived lightness (`L*`) rather than raw RGB values (inspired by *The Pudding*'s `makeup-shades` audit).
+- **Color-Space Conversion:** Hex swatches converted to **CIE L*a*b* (D65 illuminant)** in Python to measure human-perceived lightness (`L*`) rather than raw RGB values (inspired by *The Pudding*'s `makeup-shades` audit).
 - **Composite Index Formula:**
   `Inclusivity Score = 0.35 × Lightness Span + 0.30 × (Medium-Deep & Deep Share) + 0.20 × Deepest Reach + 0.15 × Undertone Diversity`
 - **Interactive Visualizations:** Built and published with **Flourish Studio** (Scatter Swatch Wall, Custom-Tiered Bar Scorecard, Undertone × Depth Heatmap).
