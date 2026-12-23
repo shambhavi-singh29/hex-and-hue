@@ -1,0 +1,2 @@
+Chart 1:
+<div class="flourish-embed flourish-scatter" data-src="visualisation/31317805"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31317805/thumbnail" width="100%" alt="scatter visualization" /></noscript></div><div class="flourish-fallback" data-for="visualisation/31317805"><a href="https://public.flourish.studio/visualisation/31317805/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/31317805/visualisation.json?ref=embed-script</a></div>
